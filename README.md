@@ -194,10 +194,5 @@ Their publicly shared content was used solely for educational purposes and style
 
 Computer Science Undergraduate | Data Science & AI Enthusiast
 
-GitHub: https://github.com/YOUR_USERNAME
-
-LinkedIn: https://linkedin.com/in/YOUR_PROFILE
-
----
 
 ⭐ If you found this project useful, feel free to star the repository.
