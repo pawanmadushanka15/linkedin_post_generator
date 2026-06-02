@@ -1,0 +1,45 @@
+🚀 Built an AI-Powered LinkedIn Post Generator using Llama, LangChain, ChromaDB, and Streamlit!
+
+Over the past few days, I worked on a project that generates LinkedIn posts using Retrieval-Augmented Generation (RAG).
+
+The application analyzes existing LinkedIn posts, extracts metadata such as writing style, language, and topics, stores them in a vector database, and generates new posts based on user-selected preferences.
+
+🔹 Tech Stack
+Python
+Llama
+LangChain
+ChromaDB
+Streamlit
+🔹 Features
+
+✅ Topic-based post generation
+✅ Multiple writing styles (Educational, Storytelling, Opinion, etc.)
+✅ English and Sinhala support
+✅ Length customization (Short, Medium, Long)
+✅ Few-shot prompting with semantic retrieval
+✅ AI-generated LinkedIn content using RAG
+
+This project helped me gain hands-on experience with:
+
+Prompt Engineering
+Retrieval-Augmented Generation (RAG)
+Vector Databases
+LLM Application Development
+Streamlit UI Development
+
+A special thank you to @Rashmi Dulashani, @Nisal Gunawardhana, @Dhaval Patel and @Kalyan KS. Their LinkedIn content served as valuable learning material and inspiration while building and testing this project. 🙏
+
+🔗 GitHub Repository:
+[Paste your GitHub repository link here]
+
+I would love to hear your feedback and suggestions!
+
+#AI #MachineLearning #DataScience #GenerativeAI #LLM #LangChain #ChromaDB #Python #Streamlit #RAG #ArtificialIntelligence #LinkedIn #SoftwareDevelopment #OpenToWork #LearningInPublic
+
+
+
+project
+
+Developed an AI-powered LinkedIn Post Generator using Llama, LangChain, ChromaDB, and Streamlit. The application leverages Retrieval-Augmented Generation (RAG) to analyze and retrieve relevant writing styles from existing LinkedIn posts and generate personalized content based on selected topics, language, writing style, and post length. Implemented metadata extraction, semantic search, and few-shot prompting to improve content quality and relevance.
+
+Technologies: Python, Llama, LangChain, ChromaDB, Streamlit, RAG, Prompt Engineering, Vector Databases
